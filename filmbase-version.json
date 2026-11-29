@@ -1,7 +1,7 @@
 {
   "android": {
-    "build": 36,
-    "version": "1.36.0",
-    "reason": "For You suggests films and shows from your own ratings, and the rating slider now says what a score means."
+    "build": 38,
+    "version": "1.38.0",
+    "reason": "See where to stream each title, browse with posters and artwork, and enjoy larger filter buttons and an easier-to-read teal."
   }
 }
