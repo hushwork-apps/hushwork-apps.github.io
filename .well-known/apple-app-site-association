@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["PAS9B7D45Y.com.hushwork.filmbase"],
+        "components": [
+          { "/": "/filmbase-match.html", "comment": "FilmBase taste match links (GH #120)" }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hushwork.filmbase",
+      "sha256_cert_fingerprints": [
+        "F7:C2:54:77:16:72:18:AC:87:A9:C0:69:9A:DD:D9:18:09:0B:79:2E:AE:40:BB:EA:0D:E0:78:77:AC:3F:5B:2D",
+        "3F:64:2E:51:67:52:C9:8F:C2:56:73:EA:52:1C:86:8F:B0:AA:90:3E:FD:91:A3:C0:80:3A:C5:FD:94:AE:A4:19",
+        "0B:98:EB:E2:B0:36:63:27:18:AB:5D:1C:84:9C:B6:E8:93:87:7F:D7:80:31:56:00:CA:86:74:33:75:8A:30:DC"
+      ]
+    }
+  }
+]
