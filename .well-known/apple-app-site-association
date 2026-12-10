@@ -2,9 +2,26 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["PAS9B7D45Y.com.hushwork.filmbase"],
+        "appIDs": [
+          "PAS9B7D45Y.com.hushwork.filmbase"
+        ],
         "components": [
-          { "/": "/filmbase-match.html", "comment": "FilmBase taste match links (GH #120)" }
+          {
+            "/": "/filmbase-match.html",
+            "comment": "FilmBase taste match links (GH #120)"
+          },
+          {
+            "/": "/filmbase-match-2.html",
+            "comment": "Same page, another preview card"
+          },
+          {
+            "/": "/filmbase-match-3.html",
+            "comment": "Same page, another preview card"
+          },
+          {
+            "/": "/filmbase-match-4.html",
+            "comment": "Same page, another preview card"
+          }
         ]
       }
     ]
