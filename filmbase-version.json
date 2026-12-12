@@ -1,7 +1,7 @@
 {
   "android": {
-    "build": 38,
-    "version": "1.38.0",
-    "reason": "See where to stream each title, browse with posters and artwork, and enjoy larger filter buttons and an easier-to-read teal."
+    "build": 46,
+    "version": "1.46.0",
+    "reason": "Compare your taste with friends, bring your ratings over from Letterboxd, and find Settings back in its own tab."
   }
 }
