@@ -1,7 +1,7 @@
 {
   "android": {
-    "build": 46,
-    "version": "1.46.0",
-    "reason": "Compare your taste with friends, bring your ratings over from Letterboxd, and find Settings back in its own tab."
+    "build": 49,
+    "version": "1.49.0",
+    "reason": "Watch together with friends, see what's popular and opening this week where you are, and import your ratings from IMDb."
   }
 }
