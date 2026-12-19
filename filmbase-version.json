@@ -1,7 +1,7 @@
 {
   "android": {
-    "build": 49,
-    "version": "1.49.0",
-    "reason": "Watch together with friends, see what's popular and opening this week where you are, and import your ratings from IMDb."
+    "build": 51,
+    "version": "1.51.0",
+    "reason": "Rate episodes and seasons just like films, see show details from the Rate tab, and pick dates more easily."
   }
 }
