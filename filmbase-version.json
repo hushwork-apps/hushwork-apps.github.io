@@ -1,7 +1,7 @@
 {
   "android": {
-    "build": 51,
-    "version": "1.51.0",
-    "reason": "Rate episodes and seasons just like films, see show details from the Rate tab, and pick dates more easily."
+    "build": 52,
+    "version": "1.52.0",
+    "reason": "Episodes and seasons now have More details, like films: when you watched, how you watched it and whether it was a rewatch."
   }
 }
