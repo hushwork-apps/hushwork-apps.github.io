@@ -1,7 +1,7 @@
 {
   "android": {
-    "build": 52,
-    "version": "1.52.0",
-    "reason": "Episodes and seasons now have More details, like films: when you watched, how you watched it and whether it was a rewatch."
+    "build": 53,
+    "version": "1.53.0",
+    "reason": "Popular right now catches big films on their opening day, so a new release in your country shows near the front."
   }
 }
